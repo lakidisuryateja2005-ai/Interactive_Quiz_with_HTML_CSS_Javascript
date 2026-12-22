@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Quiz</title>
+        <link rel="stylesheet" href="quiz.css">
+    </head>
+    <body>
+        <div class="quiz">
+            <h1>Quiz</h1>
+            <p id="question"></p>
+            <button onclick="checkAnswer('A')">A</button><br><br>
+            <button onclick="checkAnswer('B')">B</button><br><br>
+            <button onclick="checkAnswer('C')">C</button><br><br>
+            <button onclick="checkAnswer('D')">D</button><br><br>
+            <div id="result" style="display: none;">
+                <h3>Score: <span id="score"></span></h3>
+                <h2>Correct Answers - 10 MCQs</h2>
+                <p>1.(B) Jupiter</p>
+                <p>2.(A) Charles Babbage</p>
+                <p>3.(C) New Delhi</p>
+                <p>4.(D) All of these</p>
+                <p>5.(B) 366</p>
+                <p>6.(B) Sun Microsystems</p>
+                <p>7.(C) Au</p>
+                <p>8.(B) Queue</p>
+                <p>9.(C) Cache Memory</p>
+                <p>10.(B) 8 bits</p>
+            </div>
+        </div>
+        <script src="quiz.js"></script>
+    </body>
+</html>
